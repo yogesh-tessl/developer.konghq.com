@@ -122,24 +122,6 @@ pages:
 
 # Post GA
   -
-    path: app/_src/explore/observability.md
-    title: 'Observability'
-    description: 'Learn how to configure observability in {{site.mesh_product_name}} using Prometheus, Grafana, Jaeger, Loki, and Datadog.'
-    url: '/mesh/observability/'
-    related_resources:
-      - text: Audit logs
-        url: /mesh/access-audit/
-      - text: '{{site.mesh_product_name}} resource sizing guidelines'
-        url: '/mesh/resource-sizing-guidelines/'
-      - text: '{{site.mesh_product_name}} version compatibility'
-        url: '/mesh/version-compatibility/'
-      - text: Policy Hub
-        url: /mesh/policies/
-      - text: Mesh CLI
-        url: /mesh/cli/
-      - text: Data plane health
-        url: /mesh/dataplane-health/
-  -
     path: app/_src/quickstart/kubernetes-demo.md
     title: 'Deploy Kong Mesh on Kubernetes'
     description: 'Start learning how {{site.mesh_product_name}} works by running and securing a simple demo application that consists of two services.'
@@ -165,4 +147,3 @@ pages:
       - security
     min_version:
       mesh: '2.12'
-
