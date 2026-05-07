@@ -48,22 +48,6 @@ pages:
     min_version:
       mesh: '2.7'
   -
-    path: app/_src/networking/dns.md
-    title: 'DNS'
-    description: 'Learn how {{site.mesh_product_name}} DNS works with virtual IPs and service naming to enable transparent proxying.'
-    url: '/mesh/dns/'
-    related_resources:
-      - text: Configure the Kong Mesh CNI
-        url: '/mesh/cni/'
-      - text: Transparent proxying
-        url: '/mesh/transparent-proxying/'
-      - text: Kubernetes annotations and labels
-        url: /mesh/annotations/
-      - text: Mesh concepts
-        url: /mesh/concepts/
-      - text: Service discovery
-        url: /mesh/service-discovery/
-  -
     path: app/_src/production/deployment/multi-zone.md
     title: 'Multi-zone deployment'
     description: 'Group equivalent MeshServices across zones and expose a unified, zone-agnostic service with global failover capabilities.'
@@ -165,4 +149,3 @@ pages:
       - security
     min_version:
       mesh: '2.12'
-
